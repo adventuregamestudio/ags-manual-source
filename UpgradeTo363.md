@@ -22,3 +22,4 @@ If your game features a text parser, it is now possible to translate its words d
 
 * Max number of AudioChannels is now 32 (was 16).
 * Removed limit of Dialog's options per topic (was 30).
+* Max number of room backgrounds is now 256 (was 5).

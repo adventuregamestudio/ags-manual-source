@@ -246,6 +246,37 @@ readonly bool AudioChannel.IsPaused
 Gets whether this audio channel is currently paused. Returns
 *true* if it is, or *false* if it is not.
 
+Example:
+
+```ags
+AudioChannel* music;
+
+function game_start()
+{
+  music = aMusic1.Play();
+}
+
+function btnMusic_OnClick(GUIControl *control, MouseButton button)
+{
+  if (music == null || music.PlayingClip == null)
+  {
+    return; // the channel is empty, there's nothing to pause
+  }
+  if (music.IsPaused)
+  {
+    music.Resume();
+    btnMusic.Text = "Pause music";
+  }
+  else
+  {
+    music.Pause();
+    btnMusic.Text = "Resume music";
+  }
+}
+```
+
+will start the music when the game starts, and let the player pause and resume it by clicking the button btnMusic. The channel is checked first, because `Play` may return null, and the channel becomes empty once the clip has finished playing.
+
 *Compatibility:* Supported by **AGS 3.6.0** and later versions.
 
 *See also:* [`AudioChannel.Pause`](AudioChannel#audiochannelpause), [`AudioChannel.Resume`](AudioChannel#audiochannelresume)

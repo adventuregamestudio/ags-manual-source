@@ -335,7 +335,7 @@ will change the speech style to a close up portrait of the character.
 *(Formerly known as `game.speech_text_align`, which is now obsolete)*
 
 ```ags
-static Alignment Speech.TextAlignment
+static HorizontalAlignment Speech.TextAlignment
 ```
 
 Sets how text in LucasArts-style speech is aligned.
@@ -343,10 +343,10 @@ Sets how text in LucasArts-style speech is aligned.
 The accepted values are
 
     eAlignLeft
-    eAlignCentre
+    eAlignCenter
     eAlignRight
 
-The default is eAlignCentre.
+The default is eAlignCenter.
 
 Example:
 

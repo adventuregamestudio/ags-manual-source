@@ -44,7 +44,7 @@ game.skip_speech_specific_key | OBSOLETE, see [`Speech.SkipKey`](Speech#speechsk
 game.speech_bubble_width | Maximum width of the thought bubble text window (default 100)
 game.speech_text_align | OBSOLETE, see [`Speech.TextAlignment`](Speech#speechtextalignment) instead.
 game.speech_text_gui | The textwindow GUI number used for sierra-style speech.
-game.text_align | Sets how text in message boxes and Sierra-style speech is aligned:<br>eAlignLeft: text aligned to left within message box (default)<br>eAlignCentre: text is centered within the message box<br>eAlignRight: text is right-aligned within the message box<br>These options do not affect LucasArts-style speech, which is always centered.
+game.text_align | Sets how text in message boxes and Sierra-style speech is aligned:<br>eAlignLeft: text aligned to left within message box (default)<br>eAlignCenter: text is centered within the message box<br>eAlignRight: text is right-aligned within the message box<br>These options do not affect LucasArts-style speech, which is always centered.
 game.text_shadow_color | Color used for speech text shadow (default 16).
 game.top_bar_XXXX | Customizations for [`DisplayTopBar`](Globalfunctions_Message#displaytopbar), see link for details
 game.total_score | Maximum possible score, initially set in the editor.

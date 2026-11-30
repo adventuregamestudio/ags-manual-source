@@ -165,7 +165,7 @@ As it's been said, textual Overlays are displayed in the way similar to the curr
 
 Following [game variables](Gamevariables) affect the textual overlay's look:
 * `game.speech_text_gui` - defines a GUI to use as a background (in "eSpeechSierraWithBackground" style only);
-* `game.text_align` - defines text alignment (eAlignLeft, eAlignCentre, eAlignRight).
+* `game.text_align` - defines text alignment (eAlignLeft, eAlignCenter, eAlignRight).
 
 *See also:*
 [`Overlay.CreateGraphical`](Overlay#overlaycreategraphical),

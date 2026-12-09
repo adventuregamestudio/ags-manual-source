@@ -370,7 +370,7 @@ Example:
 ```ags
 DrawingSurface *surface = Room.GetDrawingSurfaceForBackground();
 surface.DrawingColor = 14;
-surface.DrawStringWrapped(80, 40, 160, Game.NormalFont, eAlignCentre, "Hello, my name is Bob.");
+surface.DrawStringWrapped(80, 40, 160, Game.NormalFont, eAlignCenter, "Hello, my name is Bob.");
 surface.Release();
 ```
 

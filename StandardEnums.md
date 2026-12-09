@@ -338,10 +338,10 @@ enum EventType {
 };
 ```
 
-*Compatibility:* the `eEventEnterRoomAfterFadein` is supported by **AGS 3.6.0** and later versions.
-The `eEventLeaveRoomAfterFadeout` and `eEventGameSaved` is supported by **AGS 3.6.1** and later versions.
-Dialog-related events and `eEventSavesScanComplete` are supported by later 3.6.x builds (see script API header for your Editor version).
-`eEventUserEvent` is the base for custom event IDs (`eEventUserEvent + N`).
+*Compatibility:* the `eEventEnterRoomAfterFadein` is supported since **AGS 3.6.0**.
+The `eEventLeaveRoomAfterFadeout` and `eEventGameSaved` is supported since **AGS 3.6.1**.
+Dialog-related events (`eEventDialog*`) and `eEventSavesScanComplete` are supported since **AGS 3.6.2**.
+`eEventUserEvent` is the base for custom event IDs (`eEventUserEvent + N`), supported since **AGS 3.6.2**.
 
 *Passed into:* on_event
 
